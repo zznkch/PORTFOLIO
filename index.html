@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#0a192f">
+    <title>PORTFOLIO</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    
+    <!-- Meta pour mobile -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="format-detection" content="telephone=no">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid container-lg">
+            <a class="navbar-brand" href="#home">
+                <span class="brand-text">ZAKARIA</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon">
+                    <i class="fas fa-bars"></i>
+                </span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Compétences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Expérience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Formation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projets</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-pattern"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-12 col-lg-7">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            <span class="name-highlight">Zakaria</span>
+                        </h1>
+                        <div class="hero-subtitle">
+                            <div class="typing-text">
+                                <span class="typed-text"></span>
+                            </div>
+                        </div>
+                        <p class="hero-description">
+                            Passionné par la technologie et la cybersécurité, je crée des solutions web modernes, performantes et sécurisées.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary">
+                                <span>Voir mes projets</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#about" class="btn btn-outline">
+                                <span>En savoir plus</span>
+                                <i class="fas fa-user"></i>
+                            </a>
+                        </div>
+                        <div class="hero-info">
+                            <div class="info-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>Disponible immédiatement</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">
+                        <span class="title-number">01.</span>
+                        <span>À propos de moi</span>
+                    </h2>
+                    <div class="title-line mx-auto"></div>
+                </div>
+            </div>
+            
+            <div class="row mt-4 mt-md-5 align-items-center">
+                <div class="col-12 col-lg-6 order-2 order-lg-1" data-aos="fade-right" data-aos-delay="100">
+                    <div class="about-visual mt-4 mt-lg-0">
+                        <div class="visual-card">
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <h3>Profil</h3>
+                                    <div class="card-stats">
+                                        <div class="stat">
+                                            <span class="number">10+</span>
+                                            <span class="label">Projets</span>
+                                        </div>
+                                        <div class="stat">
+                                            <span class="number">3+</span>
+                                            <span class="label">Années d'expérience</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <div class="info-grid">
+                                        <div class="info-item">
+                                            <i class="fas fa-user"></i>
+                                            <div>
+                                                <strong>Nom</strong>
+                                                <span>Zakaria</span>
+                                            </div>
+                                        </div>
+                                        <div class="info-item">
+                                            <i class="fas fa-calendar"></i>
+                                            <div>
+                                                <strong>Naissance</strong>
+                                                <span>13/01/2007</span>
+                                            </div>
+                                        </div>
+                                        <div class="info-item">
+                                            <i class="fas fa-envelope"></i>
+                                            <div>
+                                                <strong>Email</strong>
+                                                <span>zakariaaitankach758@gmail.com</span>
+                                            </div>
+                                        </div>
+                                        <div class="info-item">
+                                            <i class="fas fa-phone"></i>
+                                            <div>
+                                                <strong>Téléphone</strong>
+                                                <span>06 58 53 57 71</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6 order-1 order-lg-2" data-aos="fade-left">
+                    <div class="about-content">
+                        <h3 class="about-subtitle">Développeur passionné & futur expert en cybersécurité</h3>
+                        <p class="about-text">
+                            Je suis un développeur web passionné avec un intérêt marqué pour la cybersécurité. 
+                            Mon ambition est de développer mes compétences techniques pour créer des solutions 
+                            digitales innovantes et sécurisées.
+                        </p>
+                        <p class="about-text">
+                            Curieux et motivé, je recherche constamment à apprendre et à m'améliorer. 
+                            Mon objectif à long terme est de créer ma propre entreprise dans le domaine 
+                            technologique.
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <i class="fas fa-code"></i>
+                                <div>
+                                    <h4>Développement Web</h4>
+                                    <p>Création de sites modernes et performants</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <div>
+                                    <h4>Cybersécurité</h4>
+                                    <p>Passion pour la sécurité des systèmes</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="about-actions mt-4">
+                            <a href="#projects" class="btn btn-sm btn-primary">
+                                <span>Voir mon travail</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">
+                        <span class="title-number">02.</span>
+                        <span>Compétences</span>
+                    </h2>
+                    <div class="title-line mx-auto"></div>
+                </div>
+            </div>
+            
+            <div class="row mt-4 mt-md-5 g-4">
+                <div class="col-12 col-md-6" data-aos="fade-up">
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <i class="fas fa-code category-icon"></i>
+                            <h3>Développement</h3>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5 / CSS3</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Responsive Design</span>
+                                <span class="skill-percent">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">UI/UX Design</span>
+                                <span class="skill-percent">82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="82"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <i class="fas fa-tools category-icon"></i>
+                            <h3>Technique</h3>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Bureautique</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Gestion de Projet</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="85"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Outils IA</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Sécurité Informatique</span>
+                                <span class="skill-percent">78%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="78"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-4 mt-md-5">
+                <div class="col-12" data-aos="fade-up">
+                    <div class="skill-category soft-skills">
+                        <div class="category-header">
+                            <i class="fas fa-users category-icon"></i>
+                            <h3>Soft Skills</h3>
+                        </div>
+                        <div class="row g-4 mt-3">
+                            <div class="col-12 col-md-4">
+                                <div class="soft-skill-card">
+                                    <div class="soft-skill-icon">
+                                        <i class="fas fa-brain"></i>
+                                    </div>
+                                    <h4>Résolution de problèmes</h4>
+                                    <p>Approche analytique et créative</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="soft-skill-card">
+                                    <div class="soft-skill-icon">
+                                        <i class="fas fa-comments"></i>
+                                    </div>
+                                    <h4>Communication</h4>
+                                    <p>Écoute active et expression claire</p>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="soft-skill-card">
+                                    <div class="soft-skill-icon">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                    <h4>Créativité</h4>
+                                    <p>Innovation et pensée originale</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">
+                        <span class="title-number">03.</span>
+                        <span>Expérience</span>
+                    </h2>
+                    <div class="title-line mx-auto"></div>
+                </div>
+            </div>
+            
+            <div class="row mt-4 mt-md-5">
+                <div class="col-12">
+                    <div class="timeline">
+                        <div class="timeline-item" data-aos="fade-up">
+                            <div class="timeline-date">Septembre 2018 – Juin 2025</div>
+                            <div class="timeline-content">
+                                <h3>Cordées de la Réussite</h3>
+                                <h4>Programme d'accompagnement éducatif</h4>
+                                <ul>
+                                    <li>Tutorats, conférences et événements éducatifs pour encourager la réussite scolaire</li>
+                                    <li>Développement de compétences en communication, travail d'équipe et leadership</li>
+                                    <li>Participation active à des projets collectifs et initiatives éducatives</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                            <div class="timeline-date">Août 2021 – Août 2022</div>
+                            <div class="timeline-content">
+                                <h3>Stage de Découverte</h3>
+                                <h4>Toyota Forbach</h4>
+                                <ul>
+                                    <li>Observation et participation à la gestion des stocks de véhicules d'occasion</li>
+                                    <li>Contribution à l'organisation des ventes et démarches administratives</li>
+                                    <li>Développement de compétences en gestion d'inventaire et communication client</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">
+                        <span class="title-number">04.</span>
+                        <span>Formation</span>
+                    </h2>
+                    <div class="title-line mx-auto"></div>
+                </div>
+            </div>
+            
+            <div class="row mt-4 mt-md-5 g-4">
+                <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up">
+                    <div class="education-card">
+                        <div class="education-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="education-date">Octobre 2025 – Décembre 2025</div>
+                        <h3>École de la Deuxième Chance (E2C) Forbach</h3>
+                        <p>Construction de mon projet professionnel en informatique et cybersécurité</p>
+                        <div class="education-tags">
+                            <span>Informatique</span>
+                            <span>Cybersécurité</span>
+                            <span>Développement</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="education-card">
+                        <div class="education-icon">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="education-date">Septembre 2023 – Juin 2025</div>
+                        <h3>Lycée Condorcet Schoeneck</h3>
+                        <p>Programme scientifique approfondi avec intérêt pour la gestion des systèmes et les enjeux techniques</p>
+                        <div class="education-tags">
+                            <span>Sciences</span>
+                            <span>Technologie</span>
+                            <span>Niveau BAC</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="education-card">
+                        <div class="education-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <div class="education-date">Septembre 2018 – Juin 2022</div>
+                        <h3>Collège Robert Schuman Behren-lès-Forbach</h3>
+                        <p>Brevet des collèges obtenu avec mention Bien et Félicitations obtenues chaque année</p>
+                        <div class="education-tags">
+                            <span>Brevet</span>
+                            <span>Mention Bien</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">
+                        <span class="title-number">05.</span>
+                        <span>Mes projets</span>
+                    </h2>
+                    <div class="title-line mx-auto"></div>
+                    <p class="section-subtitle">Découvrez mes réalisations en développement web</p>
+                </div>
+            </div>
+            
+            <div class="row mt-4 mt-md-5 g-4">
+                <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://delicebynaoual.github.io/Delice-by-Naoual/" target="_blank" 
+                                   aria-label="Voir le projet Délice by Naoual">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Délice by Naoual</h3>
+                            <p>Site vitrine pour une entreprise culinaire avec système de contact et commande</p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Responsive</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://procode-site.github.io/Christophe-Muller/" target="_blank"
+                                   aria-label="Voir le portfolio formateur">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Portfolio Formateur</h3>
+                            <p>Portfolio professionnel pour un formateur avec présentation de compétences</p>
+                            <div class="project-tech">
+                                <span>HTML5</span>
+                                <span>Bootstrap</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-12 col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://zznkch.github.io/cosmic.io/" target="_blank"
+                                   aria-label="Voir le jeu Neon Devil">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Neon Devil</h3>
+                            <p>Jeu vidéo web avec mécaniques .io et design néon</p>
+                            <div class="project-tech">
+                                <span>HTML5 Canvas</span>
+                                <span>JavaScript</span>
+                                <span>Animations</span>
+                                <span>Game Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5 text-center">
+                <div class="col-12">
+                    <a href="https://github.com/zznkch" target="_blank" class="btn btn-primary btn-github">
+                        <i class="fab fa-github"></i>
+                        <span>Explorer GitHub</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" aria-label="Retour en haut">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+    
+    <script>
+        // Initialiser AOS avec options responsive
+        AOS.init({
+            duration: 600,
+            once: true,
+            offset: 50,
+            delay: 100,
+            easing: 'ease-out-cubic',
+            disable: function() {
+                return window.innerWidth < 768;
+            }
+        });
+        
+        // Typing Animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const typed = new Typed('.typed-text', {
+                strings: [
+                    'Développeur Web',
+                    'Cybersécurité',
+                    'UI/UX Designer',
+                    'Créateur Digital'
+                ],
+                typeSpeed: 50,
+                backSpeed: 30,
+                backDelay: 1500,
+                startDelay: 300,
+                loop: true,
+                showCursor: true,
+                cursorChar: '|',
+                smartBackspace: true
+            });
+        });
+        
+        // Prévenir les transitions pendant le resize
+        let resizeTimer;
+        window.addEventListener('resize', function() {
+            document.body.classList.add('resize-animation-stopper');
+            clearTimeout(resizeTimer);
+            resizeTimer = setTimeout(function() {
+                document.body.classList.remove('resize-animation-stopper');
+            }, 400);
+        });
+    </script>
+</body>
+</html>
